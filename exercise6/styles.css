@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.sidebar {
+  float: left;
+  width: 30%;
+  background: rgb(239, 167, 118);
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.main-content {
+  float: right;
+  width: 69%;
+  background: rgb(250, 211, 186);
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+footer {
+  clear: both;
+  background: rgb(235, 255, 157);
+  color: black;
+  text-align: center;
+  padding: 10px;
+  margin-top: 10px;
+}

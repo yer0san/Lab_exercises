@@ -1,0 +1,11 @@
+.profile-card {
+    width: 300px;             
+    padding: 20px;            
+    border: 2px solid green;   
+    margin: 100px auto;
+    box-sizing: border-box;  
+    text-align: center;
+    background-color: #cbfe65;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+}

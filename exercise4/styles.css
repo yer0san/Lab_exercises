@@ -1,0 +1,23 @@
+body {
+    background-color: #f0c9c9;
+}
+
+article {
+    width: 60%;
+    margin: 50px auto;
+    font-family: 'Poppins', sans-serif;
+    color: #0e0101;
+
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+    text-align: justify;
+
+    background-color: rgb(212, 111, 111);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    letter-spacing: 2px;
+}

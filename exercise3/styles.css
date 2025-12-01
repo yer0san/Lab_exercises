@@ -1,0 +1,30 @@
+nav > ul {
+    border: 2px solid rgb(234, 3, 110);
+    width: 300px;
+    padding: 20;
+}
+
+nav ul li:first-child a {
+    font-weight: bold;
+    color: blue;
+}
+
+nav ul li a:hover {
+    color: red;
+}
+
+a[data-active="true"] {
+    background-color: rgb(101, 206, 212);
+    padding: 6px;
+    border-radius: 4px;
+}
+
+nav ul li {
+    list-style: none;
+    padding: 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+}
